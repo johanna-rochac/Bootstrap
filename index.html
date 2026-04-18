@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teatro Nacional</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-dark text-light">
+
+    <header class="bg-black border-bottom border-danger">
+        <nav class="navbar navbar-expand-lg navbar-dark container py-3">
+            <div class="container-fluid">
+                <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    <img src="img/Logo-Gobierno-CNC-BLANCO.png" alt="Logo" height="50" class="me-3">
+                    <div class="lh-1">
+                        <span class="fs-4 fw-bold d-block">Teatro Nacional</span>
+                        <small class="text-danger">de El Salvador</small>
+                    </div>
+                </a>
+                <button class="navbar-toggler border-danger" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto text-uppercase">
+                    <li class="nav-item"><a class="nav-link btn btn-outline-danger text-light ms-lg-3 px-4" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-outline-danger text-light ms-lg-3 px-4" href="Acerca de.html">Acerca de</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-outline-danger text-light ms-lg-3 px-4" href="Galeria.html">Galeria</a></li>    
+                    <li class="nav-item"><a class="nav-link btn btn-outline-danger text-light ms-lg-3 px-4" href="contactos.html">Contactos</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-outline-danger text-light ms-lg-3 px-4" href="creadores.html">Creadores</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="text-center mb-5 pb-3">
+        <div class="container py-4">
+            <h1 class="display-3 fw-bold text-danger">Bienvenido</h1>
+            <p class="lead text-secondary">Un espacio donde el arte, la música y la tradición salvadoreña cobran vida.</p>
+        </div>
+    </main>
+
+    <div class="container my-5">
+        <h2 class="text-center mb-5 border-bottom border-danger pb-3">Próximas Funciones</h2>
+
+        <div class="row g-4">
+            
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 bg-black border-secondary shadow-lg">
+                    <img src="img/fantasma_dela opera.jpg" class="card-img-top img-fluid grayscale" alt="El Fantasma de la Ópera" style="filter: brightness(0.7);">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title text-danger fw-bold">El Fantasma de la Ópera</h5>
+                        <p class="card-text text-secondary small">Una historia de pasión, misterio y música en los pasillos de la Ópera de París.</p>
+                        <div class="mt-auto">
+                            <span class="badge bg-danger mb-2">Gran Estreno</span>
+                            <a href="contactos.html" class="btn btn-outline-danger w-100">Comprar Entradas</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 bg-black border-secondary shadow-lg">
+                    <img src="img/hamlet.jpg" class="card-img-top img-fluid" alt="Hamlet" height="200" style="filter: brightness(0.7); ">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title text-danger fw-bold">Hamlet</h5>
+                        <p class="card-text text-secondary small">La tragedia clásica de Shakespeare sobre la duda, la traición y la venganza real.</p>
+                        <div class="mt-auto">
+                            <span class="badge bg-secondary mb-2">Clásico</span>
+                            <a href="contactos.html" class="btn btn-outline-danger w-100">Comprar Entradas</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 bg-black border-secondary shadow-lg">
+                    <img src="img/losmiserables.jpg" class="card-img-top img-fluid" alt="Los Miserables" style="filter: brightness(0.7);">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title text-danger fw-bold">Los Miserables</h5>
+                        <p class="card-text text-secondary small">Un épico viaje de redención en medio de la revolución francesa.</p>
+                        <div class="mt-auto">
+                            <span class="badge bg-warning text-dark mb-2">Últimas Funciones</span>
+                            <a href="contactos.html" class="btn btn-outline-danger w-100">Comprar Entradas</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="bg-black text-secondary py-4 border-top border-secondary mt-5">
+        <div class="container text-center">
+            <p class="small">&copy; 2026 Teatro Nacional. Todos los derechos reservados.</p>
+            <p class="small">Usando solo clases de Bootstrap 5.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
